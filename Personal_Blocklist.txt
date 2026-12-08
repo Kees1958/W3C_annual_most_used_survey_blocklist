@@ -36,17 +36,19 @@ bnr.nl##div[class*="Ticker-module"]
 ||chartbeat.com^$domain=bnr.nl
 ||googletagmanager.com^$domain=bnr.nl
 
-! DPG Media fix
+! DPG Media cookie consent
 ||dpgmedia.nl^$script,redirect=noop.js
-||dpgmedia.com^$domain=nu.nl|volkskrant.nl|tweakers.net 
-||dpns-notifications.com^$domain=nu.nl|volkskrant.nl|tweakers.net 
-||advertising-cdn.dpgmedia.cloud^$domain=nu.nl|volkskrant.nl|tweakers.net 
 ||dpgmedia.net^$domain=nu.nl|volkskrant.nl|tweakers.net 
 ||*$subdocument,domain=nu.nl|volkskrant.nl|tweakers.net
 volkskrant.nl,tweakers.net,nu.nl#%#//scriptlet('prevent-addEventListener', 'click', 'isTrusted')
 volkskrant.nl,tweakers.net,nu.nl#%#//scriptlet('prevent-window-open', 'dpgmedia.nl')
 volkskrant.nl,tweakers.net,nu.nl#%#//scriptlet('prevent-navigation', 'dpgmedia.nl')
 volkskrant.nl,tweakers.net,nu.nl#%#//scriptlet('prevent-popunder', 'dpgmedia.nl')
+
+! DPG Media advertising
+||dpgmedia.com^$domain=nu.nl|volkskrant.nl|tweakers.net 
+||dpns-notifications.com^$domain=nu.nl|volkskrant.nl|tweakers.net 
+||advertising-cdn.dpgmedia.cloud^$domain=nu.nl|volkskrant.nl|tweakers.net 
 
 
 !Nu.nl

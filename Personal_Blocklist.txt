@@ -37,7 +37,7 @@ bnr.nl##div[class*="Ticker-module"]
 ||googletagmanager.com^$domain=bnr.nl
 
 ! DPG Media fix
-||dpgmedia.nl^$redirect=noop.js
+||dpgmedia.nl^$script,redirect=noop.js
 ||dpgmedia.com^$domain=nu.nl|volkskrant.nl|tweakers.net 
 ||dpns-notifications.com^$domain=nu.nl|volkskrant.nl|tweakers.net 
 ||advertising-cdn.dpgmedia.cloud^$domain=nu.nl|volkskrant.nl|tweakers.net 

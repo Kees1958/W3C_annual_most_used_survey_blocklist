@@ -3,7 +3,7 @@
 ! Title: Kees1958 personal blocklist for bookmarked websites
 ! Expires: 7 days
 !
-! Version: 2026.12.08
+! Version: 2026.12.10
 !
 ! You are allowed to use this freely, but at your own risk. 
 ! List contains only default (basic) ABP rules
@@ -37,7 +37,7 @@ bnr.nl##div[class*="Ticker-module"]
 ||googletagmanager.com^$domain=bnr.nl
 
 ! DPG Media cookie consent
-||dpgmedia.nl^$script,redirect=noop.js
+||dpgmedia.nl^$redirect=noop.js
 ||dpgmedia.net^$domain=nu.nl|volkskrant.nl|tweakers.net 
 ||*$subdocument,domain=nu.nl|volkskrant.nl|tweakers.net
 volkskrant.nl,tweakers.net,nu.nl#%#//scriptlet('prevent-addEventListener', 'click', 'isTrusted')
